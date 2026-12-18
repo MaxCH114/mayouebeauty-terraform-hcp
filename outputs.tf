@@ -8,3 +8,7 @@ output "s3_bucket_name" {
 }
 
 
+output "s3_bucket_arn" {
+  description = "ARN of the MayoueBeauty S3 bucket"
+  value       = aws_s3_bucket.mayouebeauty.arn
+}
