@@ -6,7 +6,7 @@ resource "aws_s3_bucket" "mayouebeauty" {
 
   tags = {
     Name        = "MayoueBeauty Demo Bucket"
-    Environment = "Development"
+    Environment = "Dev"
     ManagedBy   = "HCP-Terraform"
   }
 }
